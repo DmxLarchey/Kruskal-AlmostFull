@@ -14,4 +14,4 @@
 #[global] Reserved Notation "x '∨ₜ' y" (at level 80, right associativity).
 #[global] Reserved Notation "x '∧ₜ' y" (at level 80, right associativity).
 #[global] Reserved Notation "P '⇄ₜ' Q" (at level 95, no associativity).
-#[global] Reserved Notation "'∃ₜ' x .. y , p" (at level 200, x binder, right associativity).
+#[global] Reserved Notation "'∃ₜ' x .. y , p" (at level 10, x binder, p at level 200, right associativity).

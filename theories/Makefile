@@ -9,7 +9,7 @@ mrproper: clean
 	find \( -name "*.aux" -o -name "*.vo*" -o -name "*.glob" \) -exec rm -f {} \;
 
 Makefile.rocq: _CoqProject
-	$(COQBIN)rocq makefile -f _CoqProject -o Makefile.rocq
+	$(COQBIN)rocq makefile --no-rocq-package-warning -f _CoqProject -o Makefile.rocq
 
 force _CoqProject Makefile: ;
 
